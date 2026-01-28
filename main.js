@@ -18,6 +18,36 @@ const translations = {
     copyText: "Copy Link",
     copiedText: "Copied!",
     retryText: "Try Again",
+    learnMoreText: "Why This Match?",
+    howTitle: "How It Works",
+    step1Title: "Answer Questions",
+    step1Desc: "7 personality questions to understand your traits, values, and relationship style.",
+    step2Title: "Smart Matching",
+    step2Desc: "Our algorithm compares your personality with idol profiles based on research.",
+    step3Title: "Get Results",
+    step3Desc: "Discover your best friend match and romantic match with compatibility scores.",
+    methodTitle: "Our Methodology",
+    methodDesc: "Each idol's personality profile is carefully built from multiple verified sources:",
+    method1: "Official Interviews - Direct quotes and self-descriptions from TV shows, magazines, and vlogs",
+    method2: "MBTI & Personality Tests - Publicly shared personality types confirmed by the idols themselves",
+    method3: "Member Testimonials - How groupmates and close colleagues describe their personality",
+    method4: "Fan Community Consensus - Long-term observations from dedicated fan communities worldwide",
+    modalTitle: "Why This Match?",
+    modalYourProfile: "Your Personality Profile",
+    modalFriendTitle: "Best Friend Match",
+    modalLoveTitle: "Romantic Match",
+    modalSourcesTitle: "How We Know This",
+    modalSourcesDesc: "Our personality profiles are built from verified sources:",
+    modalSource1: "Official Interviews & Vlogs - Self-descriptions from variety shows, behind-the-scenes content, and magazine interviews",
+    modalSource2: "MBTI Results - Personality types publicly confirmed by the idols themselves",
+    modalSource3: "Member Testimonials - How their groupmates describe their personality traits",
+    modalSource4: "Fan Community Research - Years of documented observations from global fan communities",
+    modalDisclaimer: "This is for entertainment purposes. Real relationships depend on many factors beyond personality matching!",
+    traitLabels: { intellectual: "Intellectual", introverted: "Introverted", creative: "Creative", caring: "Caring", playful: "Playful", romantic: "Romantic" },
+    matchExplanations: {
+      friend: "You matched as best friends because you share similar values and communication styles. {name} is known for {trait}, which aligns with your personality. Your compatible traits suggest you'd have great conversations and understand each other naturally.",
+      love: "You matched romantically because your personalities complement each other. {name}'s {trait} balances well with your style. Based on interviews and member testimonials, {name} values {value} in relationships - something that matches your answers."
+    },
     questions: [
       { text: "It's Saturday night. What's your ideal plan?", options: ["Cozy night in with a good book or movie", "Party or concert with friends!", "Deep conversation over coffee with a close friend", "Trying something creative - art, music, cooking"] },
       { text: "What quality do you value most in a relationship?", options: ["Intellectual connection and deep talks", "Loyalty and emotional support", "Fun, laughter, and adventures together", "Passion and romantic gestures"] },
@@ -46,6 +76,36 @@ const translations = {
     copyText: "링크 복사",
     copiedText: "복사됨!",
     retryText: "다시 하기",
+    learnMoreText: "왜 이 매치가 나왔을까?",
+    howTitle: "작동 원리",
+    step1Title: "질문에 답하기",
+    step1Desc: "7개의 성격 질문으로 당신의 특성, 가치관, 관계 스타일을 파악합니다.",
+    step2Title: "스마트 매칭",
+    step2Desc: "리서치 기반의 아이돌 프로필과 당신의 성격을 비교 분석합니다.",
+    step3Title: "결과 확인",
+    step3Desc: "베스트 프렌드 매치와 로맨틱 매치를 궁합 점수와 함께 확인하세요.",
+    methodTitle: "분석 방법론",
+    methodDesc: "각 아이돌의 성격 프로필은 검증된 여러 소스를 바탕으로 구축됩니다:",
+    method1: "공식 인터뷰 - TV 프로그램, 잡지, 브이로그에서의 직접 인용과 자기 묘사",
+    method2: "MBTI & 성격 테스트 - 아이돌 본인이 공개한 성격 유형",
+    method3: "멤버 증언 - 그룹 멤버와 주변인이 설명하는 성격",
+    method4: "팬 커뮤니티 분석 - 전 세계 팬덤의 장기간 관찰 기록",
+    modalTitle: "왜 이 매치가 나왔을까?",
+    modalYourProfile: "당신의 성격 프로필",
+    modalFriendTitle: "베스트 프렌드 매치",
+    modalLoveTitle: "로맨틱 매치",
+    modalSourcesTitle: "근거 자료",
+    modalSourcesDesc: "아이돌 성격 프로필은 검증된 자료를 기반으로 합니다:",
+    modalSource1: "공식 인터뷰 & 브이로그 - 예능, 비하인드 콘텐츠, 잡지 인터뷰에서의 자기 묘사",
+    modalSource2: "MBTI 결과 - 아이돌 본인이 공개적으로 확인한 성격 유형",
+    modalSource3: "멤버 증언 - 그룹 멤버들이 설명하는 성격 특성",
+    modalSource4: "팬 커뮤니티 리서치 - 전 세계 팬덤의 수년간 기록된 관찰",
+    modalDisclaimer: "이 결과는 재미를 위한 것입니다. 실제 관계는 성격 매칭 외에도 많은 요소에 달려있습니다!",
+    traitLabels: { intellectual: "지적", introverted: "내향적", creative: "창의적", caring: "다정함", playful: "유쾌함", romantic: "로맨틱" },
+    matchExplanations: {
+      friend: "{name}과(와) 베스트 프렌드로 매치된 이유는 비슷한 가치관과 소통 방식을 공유하기 때문입니다. {name}은(는) {trait}으로 알려져 있으며, 이는 당신의 성격과 잘 맞습니다. 호환되는 특성들이 자연스러운 대화와 서로에 대한 이해를 가능하게 합니다.",
+      love: "{name}과(와) 로맨틱 매치가 된 이유는 서로의 성격이 보완적이기 때문입니다. {name}의 {trait}이(가) 당신의 스타일과 균형을 이룹니다. 인터뷰와 멤버 증언에 따르면 {name}은(는) 관계에서 {value}을(를) 중요시하며, 이는 당신의 답변과 일치합니다."
+    },
     questions: [
       { text: "토요일 밤, 당신의 이상적인 계획은?", options: ["책이나 영화와 함께 편안한 밤", "친구들과 파티나 콘서트!", "친한 친구와 커피 마시며 깊은 대화", "창작 활동 - 예술, 음악, 요리"] },
       { text: "관계에서 가장 중요하게 생각하는 것은?", options: ["지적인 교감과 깊은 대화", "충성심과 정서적 지지", "재미, 웃음, 모험", "열정과 로맨틱한 표현"] },
@@ -359,21 +419,46 @@ function setLanguage(lang) {
 
 // Update UI Text
 function updateUIText() {
-  document.getElementById('landing-desc').textContent = t('landingDesc');
-  document.getElementById('btn-start-text').textContent = t('btnStart');
-  document.getElementById('idol-count').textContent = t('idolCount');
-  document.getElementById('question-label').textContent = t('questionLabel');
-  document.getElementById('of-label').textContent = t('ofLabel');
-  document.getElementById('loading-text').textContent = t('loadingText');
-  document.getElementById('loading-subtext').textContent = t('loadingSubtext');
-  document.getElementById('results-title').textContent = t('resultsTitle');
-  document.getElementById('friend-label').textContent = t('friendLabel');
-  document.getElementById('love-label').textContent = t('loveLabel');
-  document.getElementById('friendship-label').textContent = t('friendshipLabel');
-  document.getElementById('romance-label').textContent = t('romanceLabel');
-  document.getElementById('share-text').textContent = t('shareText');
-  document.getElementById('copy-text').textContent = t('copyText');
-  document.getElementById('retry-text').textContent = t('retryText');
+  const setText = (id, key) => {
+    const el = document.getElementById(id);
+    if (el) el.textContent = t(key) || translations.en[key] || '';
+  };
+  const setHTML = (id, key) => {
+    const el = document.getElementById(id);
+    if (el) el.innerHTML = t(key) || translations.en[key] || '';
+  };
+
+  setText('landing-desc', 'landingDesc');
+  setText('btn-start-text', 'btnStart');
+  setText('idol-count', 'idolCount');
+  setText('question-label', 'questionLabel');
+  setText('of-label', 'ofLabel');
+  setText('loading-text', 'loadingText');
+  setText('loading-subtext', 'loadingSubtext');
+  setText('results-title', 'resultsTitle');
+  setText('friend-label', 'friendLabel');
+  setText('love-label', 'loveLabel');
+  setText('friendship-label', 'friendshipLabel');
+  setText('romance-label', 'romanceLabel');
+  setText('share-text', 'shareText');
+  setText('copy-text', 'copyText');
+  setText('retry-text', 'retryText');
+  setText('learn-more-text', 'learnMoreText');
+
+  // How It Works section
+  setText('how-title', 'howTitle');
+  setText('step1-title', 'step1Title');
+  setText('step1-desc', 'step1Desc');
+  setText('step2-title', 'step2Title');
+  setText('step2-desc', 'step2Desc');
+  setText('step3-title', 'step3Title');
+  setText('step3-desc', 'step3Desc');
+  setText('method-title', 'methodTitle');
+  setText('method-desc', 'methodDesc');
+  setHTML('method1', 'method1');
+  setHTML('method2', 'method2');
+  setHTML('method3', 'method3');
+  setHTML('method4', 'method4');
 }
 
 // Start Quiz
@@ -514,4 +599,126 @@ function copyResult() {
 
 function restartQuiz() {
   showScreen('language-select');
+}
+
+// Learn More Modal Functions
+function openLearnMore() {
+  const modal = document.getElementById('learn-more-modal');
+  modal.classList.add('active');
+  document.body.style.overflow = 'hidden';
+  populateLearnMore();
+}
+
+function closeLearnMore() {
+  const modal = document.getElementById('learn-more-modal');
+  modal.classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+// Close modal on outside click
+document.addEventListener('click', (e) => {
+  const modal = document.getElementById('learn-more-modal');
+  if (e.target === modal) closeLearnMore();
+});
+
+// Populate Learn More Modal
+function populateLearnMore() {
+  const { friendMatch, loveMatch } = window.currentResults;
+  const traitLabels = t('traitLabels') || translations.en.traitLabels;
+
+  // User traits display
+  const userTraitsEl = document.getElementById('user-traits-display');
+  const maxUserTrait = Math.max(...Object.values(userTraits).map(Math.abs)) || 1;
+  let traitsHTML = '';
+  for (const [trait, value] of Object.entries(userTraits)) {
+    const normalized = ((value / maxUserTrait) * 50) + 50;
+    const label = traitLabels[trait] || trait;
+    traitsHTML += `
+      <div class="trait-bar">
+        <span class="trait-label">${label}</span>
+        <div class="trait-progress"><div class="trait-fill" style="width: ${normalized}%"></div></div>
+        <span class="trait-value">${Math.round(normalized)}%</span>
+      </div>
+    `;
+  }
+  userTraitsEl.innerHTML = traitsHTML;
+
+  // Friend match detail
+  const friendDetail = document.getElementById('modal-friend-detail');
+  const friendTraitKey = getTopTrait(friendMatch.idol.traits);
+  const friendTraitLabel = traitLabels[friendTraitKey] || friendTraitKey;
+  const friendExplanation = (t('matchExplanations')?.friend || translations.en.matchExplanations.friend)
+    .replace('{name}', friendMatch.idol.name)
+    .replace('{trait}', friendTraitLabel.toLowerCase())
+    .replace('{value}', friendTraitLabel.toLowerCase());
+
+  friendDetail.innerHTML = `
+    <div class="match-header">
+      <span class="match-emoji">${friendMatch.idol.emoji}</span>
+      <div>
+        <div class="match-name">${friendMatch.idol.name}</div>
+        <div class="match-group">${friendMatch.idol.group}</div>
+      </div>
+    </div>
+    <p class="match-explanation">${friendExplanation}</p>
+    <div class="trait-comparison">
+      <strong>${currentLang === 'ko' ? '주요 특성' : 'Key Traits'}:</strong>
+      ${getTraitDescription(friendMatch.idol.traits, traitLabels)}
+    </div>
+  `;
+
+  // Love match detail
+  const loveDetail = document.getElementById('modal-love-detail');
+  const loveTraitKey = getTopTrait(loveMatch.idol.traits);
+  const loveTraitLabel = traitLabels[loveTraitKey] || loveTraitKey;
+  const loveExplanation = (t('matchExplanations')?.love || translations.en.matchExplanations.love)
+    .replace('{name}', loveMatch.idol.name)
+    .replace('{trait}', loveTraitLabel.toLowerCase())
+    .replace('{value}', loveTraitLabel.toLowerCase());
+
+  loveDetail.innerHTML = `
+    <div class="match-header">
+      <span class="match-emoji">${loveMatch.idol.emoji}</span>
+      <div>
+        <div class="match-name">${loveMatch.idol.name}</div>
+        <div class="match-group">${loveMatch.idol.group}</div>
+      </div>
+    </div>
+    <p class="match-explanation">${loveExplanation}</p>
+    <div class="trait-comparison">
+      <strong>${currentLang === 'ko' ? '주요 특성' : 'Key Traits'}:</strong>
+      ${getTraitDescription(loveMatch.idol.traits, traitLabels)}
+    </div>
+  `;
+
+  // Update modal text
+  updateModalText();
+}
+
+function getTopTrait(traits) {
+  return Object.entries(traits).sort((a, b) => b[1] - a[1])[0][0];
+}
+
+function getTraitDescription(traits, labels) {
+  const sorted = Object.entries(traits).sort((a, b) => b[1] - a[1]).slice(0, 3);
+  return sorted.map(([k, v]) => `${labels[k] || k} ${v}/5`).join(', ');
+}
+
+function updateModalText() {
+  const setText = (id, key) => {
+    const el = document.getElementById(id);
+    if (el) el.textContent = t(key) || translations.en[key] || '';
+  };
+
+  setText('modal-title', 'modalTitle');
+  setText('modal-your-profile', 'modalYourProfile');
+  setText('modal-friend-title', 'modalFriendTitle');
+  setText('modal-love-title', 'modalLoveTitle');
+  setText('modal-sources-title', 'modalSourcesTitle');
+  setText('modal-sources-desc', 'modalSourcesDesc');
+  setText('modal-source1', 'modalSource1');
+  setText('modal-source2', 'modalSource2');
+  setText('modal-source3', 'modalSource3');
+  setText('modal-source4', 'modalSource4');
+  setText('modal-disclaimer', 'modalDisclaimer');
 }
