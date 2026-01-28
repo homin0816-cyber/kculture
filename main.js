@@ -436,11 +436,24 @@ function showScreen(screenId) {
   document.getElementById(screenId).classList.add('active');
 }
 
-// Set Language
+// Set Language (from language selection screen)
 function setLanguage(lang) {
   currentLang = lang;
   showScreen('landing');
   updateUIText();
+  syncLangDropdown();
+}
+
+// Change Language (from dropdown on landing page)
+function changeLanguage(lang) {
+  currentLang = lang;
+  updateUIText();
+}
+
+// Sync language dropdown with current language
+function syncLangDropdown() {
+  const dropdown = document.getElementById('lang-dropdown');
+  if (dropdown) dropdown.value = currentLang;
 }
 
 // Update UI Text

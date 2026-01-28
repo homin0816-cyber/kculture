@@ -231,8 +231,47 @@ body {
 .description {
   font-size: 1.1rem;
   color: #b0b0b0;
-  margin-bottom: 40px;
+  margin-bottom: 30px;
   line-height: 1.6;
+}
+
+.language-selector {
+  margin-bottom: 25px;
+}
+
+.language-selector select {
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.3s ease;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23fff' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  padding-right: 40px;
+}
+
+.language-selector select:hover {
+  border-color: #c44dff;
+  background-color: rgba(196, 77, 255, 0.1);
+}
+
+.language-selector select:focus {
+  border-color: #c44dff;
+  box-shadow: 0 0 15px rgba(196, 77, 255, 0.3);
+}
+
+.language-selector select option {
+  background: #1a1a2e;
+  color: #fff;
+  padding: 10px;
 }
 
 .btn-start {
