@@ -208,8 +208,14 @@ const translations = {
     method4: "Consenso de Comunidad Fan - Observaciones a largo plazo de comunidades de fans dedicadas",
     modalTitle: "¿Por qué este match?",
     modalYourProfile: "Tu Perfil de Personalidad",
+    modalFriendTitle: "Match de Mejor Amigo",
+    modalLoveTitle: "Match Romántico",
     modalSourcesTitle: "Cómo Lo Sabemos",
     modalSourcesDesc: "Nuestros perfiles de personalidad se construyen de fuentes verificadas:",
+    modalSource1: "Entrevistas Oficiales y Vlogs - Autodescripciones de programas de variedades, contenido detrás de escenas y entrevistas de revistas",
+    modalSource2: "Resultados de MBTI - Tipos de personalidad confirmados públicamente por los propios idols",
+    modalSource3: "Testimonios de Miembros - Cómo sus compañeros de grupo describen sus rasgos de personalidad",
+    modalSource4: "Investigación de la Comunidad Fan - Años de observaciones documentadas de comunidades de fans globales",
     modalDisclaimer: "Esto es solo para entretenimiento. ¡Las relaciones reales dependen de muchos factores más allá del matching de personalidad!",
     traitLabels: { intellectual: "Intelectual", introverted: "Introvertido", creative: "Creativo", caring: "Cariñoso", playful: "Juguetón", romantic: "Romántico" },
     matchExplanations: {
@@ -244,6 +250,36 @@ const translations = {
     copyText: "Copiar Link",
     copiedText: "Copiado!",
     retryText: "Tentar Novamente",
+    learnMoreText: "Por que este match?",
+    howTitle: "Como Funciona",
+    step1Title: "Responda Perguntas",
+    step1Desc: "7 perguntas de personalidade para entender seus traços, valores e estilo de relacionamento.",
+    step2Title: "Matching Inteligente",
+    step2Desc: "Nosso algoritmo compara sua personalidade com perfis de idols baseados em pesquisa.",
+    step3Title: "Veja Resultados",
+    step3Desc: "Descubra seu melhor amigo e match romântico com pontuações de compatibilidade.",
+    methodTitle: "Nossa Metodologia",
+    methodDesc: "O perfil de personalidade de cada idol é construído cuidadosamente de múltiplas fontes verificadas:",
+    method1: "Entrevistas Oficiais - Citações diretas e autodescrições de programas de TV, revistas e vlogs",
+    method2: "MBTI e Testes de Personalidade - Tipos de personalidade publicamente compartilhados e confirmados pelos idols",
+    method3: "Testemunhos de Membros - Como os colegas de grupo descrevem sua personalidade",
+    method4: "Consenso da Comunidade Fan - Observações de longo prazo de comunidades de fãs dedicadas",
+    modalTitle: "Por que este match?",
+    modalYourProfile: "Seu Perfil de Personalidade",
+    modalFriendTitle: "Match de Melhor Amigo",
+    modalLoveTitle: "Match Romântico",
+    modalSourcesTitle: "Como Sabemos Isso",
+    modalSourcesDesc: "Nossos perfis de personalidade são construídos de fontes verificadas:",
+    modalSource1: "Entrevistas Oficiais & Vlogs - Autodescrições de programas de variedades, conteúdo de bastidores e entrevistas de revistas",
+    modalSource2: "Resultados MBTI - Tipos de personalidade publicamente confirmados pelos próprios idols",
+    modalSource3: "Testemunhos de Membros - Como seus colegas de grupo descrevem seus traços de personalidade",
+    modalSource4: "Pesquisa da Comunidade Fan - Anos de observações documentadas de comunidades de fãs globais",
+    modalDisclaimer: "Isso é apenas para entretenimento. Relacionamentos reais dependem de muitos fatores além do matching de personalidade!",
+    traitLabels: { intellectual: "Intelectual", introverted: "Introvertido", creative: "Criativo", caring: "Carinhoso", playful: "Brincalhão", romantic: "Romântico" },
+    matchExplanations: {
+      friend: "Vocês combinaram como melhores amigos porque compartilham valores e estilos de comunicação similares. {name} é conhecido por ser {trait}, o que se alinha com sua personalidade.",
+      love: "Vocês combinaram romanticamente porque suas personalidades se complementam. O {trait} de {name} equilibra bem com seu estilo."
+    },
     questions: [
       { text: "É sábado à noite. Qual é seu plano ideal?", options: ["Noite aconchegante com um bom livro ou filme", "Festa ou show com amigos!", "Conversa profunda com café com um amigo próximo", "Tentar algo criativo - arte, música, culinária"] },
       { text: "Qual qualidade você mais valoriza em um relacionamento?", options: ["Conexão intelectual e conversas profundas", "Lealdade e apoio emocional", "Diversão, risadas e aventuras juntos", "Paixão e gestos românticos"] },
@@ -272,6 +308,36 @@ const translations = {
     copyText: "Salin Link",
     copiedText: "Tersalin!",
     retryText: "Coba Lagi",
+    learnMoreText: "Kenapa Match Ini?",
+    howTitle: "Cara Kerja",
+    step1Title: "Jawab Pertanyaan",
+    step1Desc: "7 pertanyaan kepribadian untuk memahami sifat, nilai, dan gaya hubunganmu.",
+    step2Title: "Matching Cerdas",
+    step2Desc: "Algoritma kami membandingkan kepribadianmu dengan profil idol berdasarkan riset.",
+    step3Title: "Lihat Hasil",
+    step3Desc: "Temukan match sahabat dan romantis dengan skor kompatibilitas.",
+    methodTitle: "Metodologi Kami",
+    methodDesc: "Profil kepribadian setiap idol dibangun dengan hati-hati dari berbagai sumber terverifikasi:",
+    method1: "Wawancara Resmi - Kutipan langsung dan deskripsi diri dari acara TV, majalah, dan vlog",
+    method2: "MBTI & Tes Kepribadian - Tipe kepribadian yang dibagikan publik dan dikonfirmasi oleh idol sendiri",
+    method3: "Testimoni Member - Bagaimana rekan grup menggambarkan kepribadian mereka",
+    method4: "Konsensus Komunitas Fan - Pengamatan jangka panjang dari komunitas penggemar yang berdedikasi",
+    modalTitle: "Kenapa Match Ini?",
+    modalYourProfile: "Profil Kepribadianmu",
+    modalFriendTitle: "Match Sahabat",
+    modalLoveTitle: "Match Romantis",
+    modalSourcesTitle: "Bagaimana Kami Tahu",
+    modalSourcesDesc: "Profil kepribadian kami dibangun dari sumber terverifikasi:",
+    modalSource1: "Wawancara Resmi & Vlog - Deskripsi diri dari variety show, konten behind-the-scenes, dan wawancara majalah",
+    modalSource2: "Hasil MBTI - Tipe kepribadian yang dikonfirmasi publik oleh idol sendiri",
+    modalSource3: "Testimoni Member - Bagaimana rekan grup menggambarkan sifat kepribadian mereka",
+    modalSource4: "Riset Komunitas Fan - Tahun-tahun pengamatan terdokumentasi dari komunitas penggemar global",
+    modalDisclaimer: "Ini hanya untuk hiburan. Hubungan nyata bergantung pada banyak faktor di luar pencocokan kepribadian!",
+    traitLabels: { intellectual: "Intelektual", introverted: "Introvert", creative: "Kreatif", caring: "Perhatian", playful: "Playful", romantic: "Romantis" },
+    matchExplanations: {
+      friend: "Kamu cocok sebagai sahabat karena berbagi nilai dan gaya komunikasi yang mirip. {name} dikenal karena {trait}, yang sejalan dengan kepribadianmu.",
+      love: "Kamu cocok secara romantis karena kepribadian kalian saling melengkapi. {trait} {name} seimbang dengan gayamu."
+    },
     questions: [
       { text: "Sabtu malam, rencana idealmu adalah?", options: ["Malam nyaman dengan buku atau film", "Pesta atau konser dengan teman!", "Ngobrol mendalam dengan teman dekat", "Coba sesuatu kreatif - seni, musik, masak"] },
       { text: "Kualitas apa yang paling kamu hargai dalam hubungan?", options: ["Koneksi intelektual dan obrolan mendalam", "Kesetiaan dan dukungan emosional", "Kesenangan, tawa, dan petualangan bersama", "Gairah dan gestur romantis"] },
@@ -300,6 +366,36 @@ const translations = {
     copyText: "คัดลอกลิงก์",
     copiedText: "คัดลอกแล้ว!",
     retryText: "ลองอีกครั้ง",
+    learnMoreText: "ทำไมถึงแมทช์นี้?",
+    howTitle: "วิธีการทำงาน",
+    step1Title: "ตอบคำถาม",
+    step1Desc: "7 คำถามเกี่ยวกับบุคลิกภาพเพื่อเข้าใจลักษณะนิสัย ค่านิยม และสไตล์ความสัมพันธ์ของคุณ",
+    step2Title: "การจับคู่อัจฉริยะ",
+    step2Desc: "อัลกอริทึมของเราเปรียบเทียบบุคลิกภาพของคุณกับโปรไฟล์ไอดอลจากการวิจัย",
+    step3Title: "ดูผลลัพธ์",
+    step3Desc: "ค้นพบเพื่อนซี้และคู่รักที่แมทช์กับคะแนนความเข้ากัน",
+    methodTitle: "วิธีการวิเคราะห์",
+    methodDesc: "โปรไฟล์บุคลิกภาพของไอดอลแต่ละคนถูกสร้างขึ้นอย่างระมัดระวังจากแหล่งข้อมูลที่ได้รับการยืนยัน:",
+    method1: "สัมภาษณ์อย่างเป็นทางการ - คำพูดโดยตรงและการบรรยายตัวเองจากรายการทีวี นิตยสาร และ vlog",
+    method2: "MBTI และแบบทดสอบบุคลิกภาพ - ประเภทบุคลิกภาพที่แชร์ต่อสาธารณะและยืนยันโดยไอดอลเอง",
+    method3: "คำให้การของสมาชิก - วิธีที่เพื่อนร่วมกลุ่มอธิบายบุคลิกภาพของพวกเขา",
+    method4: "ฉันทามติของชุมชนแฟน - การสังเกตระยะยาวจากชุมชนแฟนที่ทุ่มเท",
+    modalTitle: "ทำไมถึงแมทช์นี้?",
+    modalYourProfile: "โปรไฟล์บุคลิกภาพของคุณ",
+    modalFriendTitle: "เพื่อนซี้ที่แมทช์",
+    modalLoveTitle: "คู่รักที่แมทช์",
+    modalSourcesTitle: "เรารู้ได้อย่างไร",
+    modalSourcesDesc: "โปรไฟล์บุคลิกภาพของเราสร้างจากแหล่งข้อมูลที่ได้รับการยืนยัน:",
+    modalSource1: "สัมภาษณ์อย่างเป็นทางการ & Vlog - การบรรยายตัวเองจากรายการวาไรตี้ เนื้อหาเบื้องหลัง และสัมภาษณ์นิตยสาร",
+    modalSource2: "ผลลัพธ์ MBTI - ประเภทบุคลิกภาพที่ยืนยันต่อสาธารณะโดยไอดอลเอง",
+    modalSource3: "คำให้การของสมาชิก - วิธีที่เพื่อนร่วมกลุ่มอธิบายลักษณะบุคลิกภาพของพวกเขา",
+    modalSource4: "การวิจัยชุมชนแฟน - หลายปีของการสังเกตที่บันทึกไว้จากชุมชนแฟนทั่วโลก",
+    modalDisclaimer: "นี่เป็นเพียงเพื่อความบันเทิง ความสัมพันธ์จริงขึ้นอยู่กับหลายปัจจัยนอกเหนือจากการจับคู่บุคลิกภาพ!",
+    traitLabels: { intellectual: "ปัญญา", introverted: "เก็บตัว", creative: "สร้างสรรค์", caring: "ห่วงใย", playful: "ขี้เล่น", romantic: "โรแมนติก" },
+    matchExplanations: {
+      friend: "คุณแมทช์เป็นเพื่อนซี้เพราะมีค่านิยมและสไตล์การสื่อสารที่คล้ายกัน {name} เป็นที่รู้จักในเรื่อง{trait} ซึ่งสอดคล้องกับบุคลิกภาพของคุณ",
+      love: "คุณแมทช์กันในเชิงโรแมนติกเพราะบุคลิกภาพของคุณเสริมกัน {trait}ของ{name} สมดุลกับสไตล์ของคุณ"
+    },
     questions: [
       { text: "คืนวันเสาร์ แผนในอุดมคติของคุณคือ?", options: ["คืนสบายๆ กับหนังสือหรือหนัง", "ปาร์ตี้หรือคอนเสิร์ตกับเพื่อน!", "คุยลึกๆ กับเพื่อนสนิทพร้อมกาแฟ", "ลองทำอะไรสร้างสรรค์ - ศิลปะ ดนตรี ทำอาหาร"] },
       { text: "คุณให้ความสำคัญกับอะไรมากที่สุดในความสัมพันธ์?", options: ["การเชื่อมต่อทางปัญญาและการสนทนาลึกซึ้ง", "ความซื่อสัตย์และการสนับสนุนทางอารมณ์", "ความสนุก เสียงหัวเราะ และการผจญภัย", "ความหลงใหลและท่าทางโรแมนติก"] },
@@ -444,17 +540,45 @@ function setLanguage(lang) {
   syncLangDropdown();
 }
 
-// Change Language (from dropdown on landing page)
-function changeLanguage(lang) {
+// Toggle custom dropdown
+function toggleDropdown() {
+  const dropdown = document.getElementById('lang-dropdown');
+  dropdown.classList.toggle('open');
+}
+
+// Select language from custom dropdown
+function selectLanguage(lang) {
   currentLang = lang;
   updateUIText();
+  syncLangDropdown();
+  toggleDropdown();
 }
 
 // Sync language dropdown with current language
 function syncLangDropdown() {
-  const dropdown = document.getElementById('lang-dropdown');
-  if (dropdown) dropdown.value = currentLang;
+  const langData = {
+    en: { flag: 'https://flagcdn.com/w40/us.png', name: 'English' },
+    ko: { flag: 'https://flagcdn.com/w40/kr.png', name: '한국어' },
+    ja: { flag: 'https://flagcdn.com/w40/jp.png', name: '日本語' },
+    es: { flag: 'https://flagcdn.com/w40/es.png', name: 'Español' },
+    pt: { flag: 'https://flagcdn.com/w40/br.png', name: 'Português' },
+    id: { flag: 'https://flagcdn.com/w40/id.png', name: 'Indonesia' },
+    th: { flag: 'https://flagcdn.com/w40/th.png', name: 'ไทย' }
+  };
+  const data = langData[currentLang];
+  const flagEl = document.getElementById('selected-flag');
+  const nameEl = document.getElementById('selected-lang');
+  if (flagEl && data) flagEl.src = data.flag;
+  if (nameEl && data) nameEl.textContent = data.name;
 }
+
+// Close dropdown when clicking outside
+document.addEventListener('click', (e) => {
+  const dropdown = document.getElementById('lang-dropdown');
+  if (dropdown && !dropdown.contains(e.target)) {
+    dropdown.classList.remove('open');
+  }
+});
 
 // Update UI Text
 function updateUIText() {

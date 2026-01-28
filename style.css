@@ -237,9 +237,18 @@ body {
 
 .language-selector {
   margin-bottom: 25px;
+  position: relative;
 }
 
-.language-selector select {
+.custom-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-selected {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   padding: 12px 20px;
   font-size: 1rem;
   font-family: 'Poppins', sans-serif;
@@ -248,30 +257,64 @@ body {
   border: 2px solid rgba(255, 255, 255, 0.2);
   border-radius: 10px;
   cursor: pointer;
-  outline: none;
   transition: all 0.3s ease;
-  appearance: none;
-  -webkit-appearance: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23fff' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: right 15px center;
-  padding-right: 40px;
 }
 
-.language-selector select:hover {
+.dropdown-selected:hover {
   border-color: #c44dff;
   background-color: rgba(196, 77, 255, 0.1);
 }
 
-.language-selector select:focus {
-  border-color: #c44dff;
-  box-shadow: 0 0 15px rgba(196, 77, 255, 0.3);
+.dropdown-arrow {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.3s ease;
 }
 
-.language-selector select option {
-  background: #1a1a2e;
-  color: #fff;
-  padding: 10px;
+.custom-dropdown.open .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+.dropdown-options {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-top: 5px;
+  background: rgba(26, 26, 46, 0.98);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  z-index: 100;
+  min-width: 160px;
+}
+
+.custom-dropdown.open .dropdown-options {
+  opacity: 1;
+  visibility: visible;
+}
+
+.dropdown-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.dropdown-option:hover {
+  background: rgba(196, 77, 255, 0.2);
+}
+
+.flag-icon {
+  width: 24px;
+  height: 18px;
+  object-fit: cover;
+  border-radius: 2px;
 }
 
 .btn-start {

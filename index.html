@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>K-Pop Soulmate Finder | Find Your Perfect K-Pop Match</title>
-  <link href="/style.css?v=4" rel="stylesheet">
+  <link href="/style.css?v=5" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -121,15 +121,43 @@
         <p class="description" id="landing-desc">Discover which K-Pop idol would be your perfect friend or romantic match based on your personality!</p>
 
         <div class="language-selector">
-          <select id="lang-dropdown" onchange="changeLanguage(this.value)">
-            <option value="en">🇺🇸 English</option>
-            <option value="ko">🇰🇷 한국어</option>
-            <option value="ja">🇯🇵 日本語</option>
-            <option value="es">🇪🇸 Español</option>
-            <option value="pt">🇧🇷 Português</option>
-            <option value="id">🇮🇩 Indonesia</option>
-            <option value="th">🇹🇭 ไทย</option>
-          </select>
+          <div class="custom-dropdown" id="lang-dropdown">
+            <button class="dropdown-selected" onclick="toggleDropdown()">
+              <img src="https://flagcdn.com/w40/us.png" alt="" class="flag-icon" id="selected-flag">
+              <span id="selected-lang">English</span>
+              <svg class="dropdown-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="dropdown-options" id="dropdown-options">
+              <div class="dropdown-option" onclick="selectLanguage('en')">
+                <img src="https://flagcdn.com/w40/us.png" alt="US" class="flag-icon">
+                <span>English</span>
+              </div>
+              <div class="dropdown-option" onclick="selectLanguage('ko')">
+                <img src="https://flagcdn.com/w40/kr.png" alt="KR" class="flag-icon">
+                <span>한국어</span>
+              </div>
+              <div class="dropdown-option" onclick="selectLanguage('ja')">
+                <img src="https://flagcdn.com/w40/jp.png" alt="JP" class="flag-icon">
+                <span>日本語</span>
+              </div>
+              <div class="dropdown-option" onclick="selectLanguage('es')">
+                <img src="https://flagcdn.com/w40/es.png" alt="ES" class="flag-icon">
+                <span>Español</span>
+              </div>
+              <div class="dropdown-option" onclick="selectLanguage('pt')">
+                <img src="https://flagcdn.com/w40/br.png" alt="BR" class="flag-icon">
+                <span>Português</span>
+              </div>
+              <div class="dropdown-option" onclick="selectLanguage('id')">
+                <img src="https://flagcdn.com/w40/id.png" alt="ID" class="flag-icon">
+                <span>Indonesia</span>
+              </div>
+              <div class="dropdown-option" onclick="selectLanguage('th')">
+                <img src="https://flagcdn.com/w40/th.png" alt="TH" class="flag-icon">
+                <span>ไทย</span>
+              </div>
+            </div>
+          </div>
         </div>
 
         <button class="btn-start" onclick="startQuiz()">
@@ -305,6 +333,6 @@
     </div>
   </div>
 
-  <script defer type="text/javascript" src="/main.js?v=4"></script>
+  <script defer type="text/javascript" src="/main.js?v=5"></script>
 </body>
 </html>
