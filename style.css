@@ -37,6 +37,124 @@ body {
   to { opacity: 1; transform: translateY(0); }
 }
 
+/* Language Selection Screen */
+#language-select {
+  max-width: 100%;
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#language-select.active {
+  display: flex;
+}
+
+.logo-marquee-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.logo-marquee {
+  position: absolute;
+  width: 100%;
+  overflow: hidden;
+  opacity: 0.15;
+}
+
+.logo-marquee.top {
+  top: 30px;
+}
+
+.logo-marquee.bottom {
+  bottom: 30px;
+}
+
+.logo-track {
+  display: flex;
+  gap: 60px;
+  width: max-content;
+  animation: scrollRight 30s linear infinite;
+}
+
+.logo-track.reverse {
+  animation: scrollLeft 30s linear infinite;
+}
+
+@keyframes scrollRight {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes scrollLeft {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+.logo-marquee img {
+  height: 40px;
+  width: auto;
+  filter: brightness(0) invert(1);
+  opacity: 0.8;
+}
+
+.language-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 600px;
+}
+
+.lang-prompt {
+  font-size: 1.2rem;
+  color: #b0b0b0;
+  margin-bottom: 30px;
+}
+
+.language-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.lang-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 24px;
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.lang-btn:hover {
+  background: rgba(196, 77, 255, 0.2);
+  border-color: #c44dff;
+  transform: translateY(-3px);
+}
+
+.lang-btn .flag {
+  font-size: 1.5rem;
+}
+
 /* Landing Page */
 #landing {
   text-align: center;
@@ -372,38 +490,78 @@ body {
 
 .share-buttons {
   display: flex;
-  gap: 15px;
+  flex-wrap: wrap;
+  gap: 10px;
   justify-content: center;
 }
 
 .share-btn {
-  padding: 12px 25px;
-  font-size: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  font-size: 0.85rem;
   font-family: 'Poppins', sans-serif;
   font-weight: 500;
   border: none;
   border-radius: 25px;
   cursor: pointer;
   transition: all 0.3s ease;
-}
-
-.share-btn.twitter {
-  background: #1da1f2;
   color: #fff;
 }
 
-.share-btn.twitter:hover {
-  background: #0d8ddb;
+.share-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+.share-btn.instagram {
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+}
+
+.share-btn.instagram:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(225, 48, 108, 0.4);
+}
+
+.share-btn.whatsapp {
+  background: #25D366;
+}
+
+.share-btn.whatsapp:hover {
+  background: #1da851;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(37, 211, 102, 0.4);
+}
+
+.share-btn.x-twitter {
+  background: #000;
+  border: 1px solid #333;
+}
+
+.share-btn.x-twitter:hover {
+  background: #1a1a1a;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+}
+
+.share-btn.messenger {
+  background: linear-gradient(45deg, #00B2FF, #006AFF);
+}
+
+.share-btn.messenger:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(0, 132, 255, 0.4);
 }
 
 .share-btn.copy {
   background: rgba(255, 255, 255, 0.1);
-  color: #fff;
   border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .share-btn.copy:hover {
   background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
 }
 
 .btn-retry {
@@ -463,5 +621,22 @@ body {
     padding-top: 15px;
     border-top: 1px solid rgba(255, 255, 255, 0.1);
     margin-top: 10px;
+  }
+
+  .language-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .logo-marquee img {
+    height: 30px;
+  }
+
+  .share-buttons {
+    flex-direction: column;
+  }
+
+  .share-btn {
+    width: 100%;
+    justify-content: center;
   }
 }
