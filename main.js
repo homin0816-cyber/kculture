@@ -134,6 +134,36 @@ const translations = {
     copyText: "リンクをコピー",
     copiedText: "コピー完了！",
     retryText: "もう一度",
+    learnMoreText: "なぜこのマッチ？",
+    howTitle: "仕組み",
+    step1Title: "質問に答える",
+    step1Desc: "7つの性格質問であなたの特性、価値観、関係スタイルを把握します。",
+    step2Title: "スマートマッチング",
+    step2Desc: "リサーチに基づいたアイドルプロフィールとあなたの性格を比較分析します。",
+    step3Title: "結果を見る",
+    step3Desc: "ベストフレンドマッチとロマンチックマッチを相性スコアと一緒に確認しましょう。",
+    methodTitle: "分析方法",
+    methodDesc: "各アイドルの性格プロフィールは検証された複数のソースから構築されています：",
+    method1: "公式インタビュー - TV番組、雑誌、Vlogからの直接引用と自己描写",
+    method2: "MBTI & 性格テスト - アイドル本人が公開した性格タイプ",
+    method3: "メンバー証言 - グループメンバーや周囲の人が説明する性格",
+    method4: "ファンコミュニティ分析 - 世界中のファンダムの長期間の観察記録",
+    modalTitle: "なぜこのマッチ？",
+    modalYourProfile: "あなたの性格プロフィール",
+    modalFriendTitle: "ベストフレンドマッチ",
+    modalLoveTitle: "ロマンチックマッチ",
+    modalSourcesTitle: "根拠資料",
+    modalSourcesDesc: "アイドルの性格プロフィールは検証された資料に基づいています：",
+    modalSource1: "公式インタビュー & Vlog - バラエティ番組、舞台裏コンテンツ、雑誌インタビューからの自己描写",
+    modalSource2: "MBTI結果 - アイドル本人が公式に確認した性格タイプ",
+    modalSource3: "メンバー証言 - グループメンバーが説明する性格特性",
+    modalSource4: "ファンコミュニティリサーチ - 世界中のファンダムの数年間の記録された観察",
+    modalDisclaimer: "この結果は娯楽目的です。実際の関係は性格マッチング以外にも多くの要素に依存します！",
+    traitLabels: { intellectual: "知的", introverted: "内向的", creative: "創造的", caring: "思いやり", playful: "遊び心", romantic: "ロマンチック" },
+    matchExplanations: {
+      friend: "{name}とベストフレンドとしてマッチした理由は、似た価値観とコミュニケーションスタイルを共有しているからです。{name}は{trait}で知られており、あなたの性格とよく合います。",
+      love: "{name}とロマンチックにマッチした理由は、お互いの性格が補完的だからです。{name}の{trait}があなたのスタイルとバランスを取ります。"
+    },
     questions: [
       { text: "土曜の夜、理想的な過ごし方は？", options: ["本や映画で静かな夜", "友達とパーティーやコンサート！", "親友とコーヒーを飲みながら深い会話", "クリエイティブな活動 - アート、音楽、料理"] },
       { text: "関係で最も大切にすることは？", options: ["知的なつながりと深い会話", "忠誠心と感情的なサポート", "楽しさ、笑い、冒険", "情熱とロマンチックな表現"] },
@@ -142,34 +172,6 @@ const translations = {
       { text: "コミュニケーションスタイルは？", options: ["感情をオープンに表現する", "言葉より行動で愛を示す", "楽しいからかいや冗談が好き", "深い意味のある会話を楽しむ"] },
       { text: "超能力を選ぶなら？", options: ["読心術 - 他人を深く理解", "テレポート - どこでも冒険！", "癒しの力 - 愛する人を助ける", "時間操作 - 完璧な瞬間を作る"] },
       { text: "理想のパートナーは？", options: ["知的に刺激してくれる人", "毎日笑わせてくれる人", "心の支えになる人", "クリエイティブでユニークな人"] }
-    ]
-  },
-  zh: {
-    langPrompt: "选择语言",
-    landingDesc: "根据你的性格，找到最适合你的K-Pop偶像朋友或恋人！",
-    btnStart: "寻找我的匹配",
-    idolCount: "50+位人气K-Pop偶像",
-    questionLabel: "问题",
-    ofLabel: "/",
-    loadingText: "正在分析你的性格...",
-    loadingSubtext: "寻找你的完美K-Pop匹配",
-    resultsTitle: "你的K-Pop匹配！",
-    friendLabel: "最佳朋友匹配",
-    loveLabel: "浪漫匹配",
-    friendshipLabel: "友谊",
-    romanceLabel: "浪漫",
-    shareText: "分享你的结果！",
-    copyText: "复制链接",
-    copiedText: "已复制！",
-    retryText: "再试一次",
-    questions: [
-      { text: "周六晚上，你理想的计划是？", options: ["看书或电影的舒适夜晚", "和朋友去派对或演唱会！", "和好友喝咖啡深度聊天", "尝试创意活动 - 艺术、音乐、烹饪"] },
-      { text: "在关系中你最看重什么？", options: ["智力上的交流和深度对话", "忠诚和情感支持", "乐趣、欢笑和冒险", "激情和浪漫的表达"] },
-      { text: "你如何应对压力？", options: ["需要独处时间充电", "和朋友倾诉", "投入创意项目", "用有趣的活动分散注意力"] },
-      { text: "选择完美的约会活动：", options: ["参观博物馆或画廊", "游乐园或有趣的活动", "一起在家做饭", "看星星和深度交谈"] },
-      { text: "你的沟通方式是？", options: ["经常坦诚表达感情", "用行动而非言语表达爱", "喜欢开玩笑和打趣", "享受深刻有意义的对话"] },
-      { text: "选择一个超能力：", options: ["读心术 - 深度理解他人", "瞬间移动 - 到处冒险！", "治愈能力 - 帮助所爱的人", "时间控制 - 创造完美时刻"] },
-      { text: "你理想的伴侣是？", options: ["在智力上激励我的人", "每天让我笑的人", "像磐石一样可靠的人", "有创意且独特的人"] }
     ]
   },
   es: {
@@ -190,6 +192,30 @@ const translations = {
     copyText: "Copiar Enlace",
     copiedText: "¡Copiado!",
     retryText: "Intentar de Nuevo",
+    learnMoreText: "¿Por qué este match?",
+    howTitle: "Cómo Funciona",
+    step1Title: "Responde Preguntas",
+    step1Desc: "7 preguntas de personalidad para entender tus rasgos, valores y estilo de relación.",
+    step2Title: "Matching Inteligente",
+    step2Desc: "Nuestro algoritmo compara tu personalidad con perfiles de idols basados en investigación.",
+    step3Title: "Obtén Resultados",
+    step3Desc: "Descubre tu mejor amigo y match romántico con puntuaciones de compatibilidad.",
+    methodTitle: "Nuestra Metodología",
+    methodDesc: "El perfil de personalidad de cada idol se construye cuidadosamente de múltiples fuentes verificadas:",
+    method1: "Entrevistas Oficiales - Citas directas y autodescripciones de programas de TV, revistas y vlogs",
+    method2: "MBTI y Tests de Personalidad - Tipos de personalidad públicamente compartidos y confirmados por los idols",
+    method3: "Testimonios de Miembros - Cómo los compañeros de grupo describen su personalidad",
+    method4: "Consenso de Comunidad Fan - Observaciones a largo plazo de comunidades de fans dedicadas",
+    modalTitle: "¿Por qué este match?",
+    modalYourProfile: "Tu Perfil de Personalidad",
+    modalSourcesTitle: "Cómo Lo Sabemos",
+    modalSourcesDesc: "Nuestros perfiles de personalidad se construyen de fuentes verificadas:",
+    modalDisclaimer: "Esto es solo para entretenimiento. ¡Las relaciones reales dependen de muchos factores más allá del matching de personalidad!",
+    traitLabels: { intellectual: "Intelectual", introverted: "Introvertido", creative: "Creativo", caring: "Cariñoso", playful: "Juguetón", romantic: "Romántico" },
+    matchExplanations: {
+      friend: "Coincidiste como mejores amigos porque comparten valores y estilos de comunicación similares. {name} es conocido por ser {trait}, lo cual se alinea con tu personalidad.",
+      love: "Coincidiste románticamente porque sus personalidades se complementan. El/la {trait} de {name} equilibra bien con tu estilo."
+    },
     questions: [
       { text: "Es sábado por la noche. ¿Cuál es tu plan ideal?", options: ["Noche acogedora con un libro o película", "¡Fiesta o concierto con amigos!", "Conversación profunda con café con un amigo cercano", "Probar algo creativo - arte, música, cocina"] },
       { text: "¿Qué cualidad valoras más en una relación?", options: ["Conexión intelectual y conversaciones profundas", "Lealtad y apoyo emocional", "Diversión, risas y aventuras juntos", "Pasión y gestos románticos"] },
@@ -413,8 +439,8 @@ function showScreen(screenId) {
 // Set Language
 function setLanguage(lang) {
   currentLang = lang;
-  updateUIText();
   showScreen('landing');
+  updateUIText();
 }
 
 // Update UI Text

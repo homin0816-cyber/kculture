@@ -14,46 +14,53 @@ body {
 
 .container {
   min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   padding: 20px;
+  position: relative;
+  overflow: hidden;
 }
 
-/* Screens */
+/* Screens - 모두 숨기고 겹쳐 놓기 */
 .screen {
-  display: none;
+  position: absolute;
+  top: 0;
+  left: 0;
   width: 100%;
-  max-width: 600px;
-  animation: fadeIn 0.5s ease;
+  min-height: 100vh;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
 }
 
+/* active 클래스가 있을 때만 표시 */
 .screen.active {
-  display: block;
+  position: relative;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
 }
 
-@keyframes fadeIn {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
+/* Landing, Quiz 등 일반 화면 */
+#landing.active,
+#quiz.active,
+#loading.active,
+#results.active {
+  display: block;
+  max-width: 600px;
+  margin: 0 auto;
+  padding-top: 40px;
 }
 
 /* Language Selection Screen */
-#language-select {
-  max-width: 100%;
-  position: relative;
-  min-height: 100vh;
+#language-select.active {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-}
-
-#language-select.active {
-  display: flex;
+  max-width: 100%;
 }
 
 .logo-marquee-container {
-  position: fixed;
+  position: absolute;
   top: 0;
   left: 0;
   width: 100%;
@@ -153,6 +160,13 @@ body {
 
 .lang-btn .flag {
   font-size: 1.5rem;
+}
+
+.flag-img {
+  width: 28px;
+  height: 20px;
+  object-fit: cover;
+  border-radius: 3px;
 }
 
 /* Landing Page */
@@ -562,6 +576,22 @@ body {
 .share-btn.copy:hover {
   background: rgba(255, 255, 255, 0.2);
   transform: translateY(-2px);
+}
+
+/* Icon-only share buttons */
+.share-btn.icon-only {
+  padding: 14px;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.share-btn.icon-only svg {
+  width: 22px;
+  height: 22px;
 }
 
 .btn-retry {
